@@ -43,7 +43,7 @@ Flux 7.064, Groene Loper 19<br>
 
 **Links:**
 
-<a target="_blank" href="http://lattes.cnpq.br/5273967542101123/"><img style=" padding-left: 5px; padding-right: 5px" src="assets/img/logos/lattes.png" height="33" title="Currículo Lattes">
+<a target="_blank" href="https://busca-cv-lattes.cnpq.br/curriculo/5273967542101123"><img style=" padding-left: 5px; padding-right: 5px" src="assets/img/logos/lattes-nova.png" height="33" title="Currículo Lattes">
 <a target="_blank" href="https://orcid.org/0000-0003-1131-2790"><img style=" padding-left: 5px; padding-right: 5px" src="assets/img/logos/orcid.png" height="33" title="ORCID">
 <a target="_blank" href="https://scholar.google.com.br/citations?user=kW6mMS8AAAAJ"><img style=" padding-left: 5px; padding-right: 5px" src="assets/img/logos/scholar.png" height="33" title="Google Scholar">
   <a target="_blank" href="https://cv.hal.science/henrique-miyamoto"><img style="padding-left: 5px; padding-right: 5px" src="assets/img/logos/hal.png" height="33" title="HAL">
